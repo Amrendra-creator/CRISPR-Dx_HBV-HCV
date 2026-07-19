@@ -1,0 +1,6 @@
+reporter_id,enzyme,format,chemistry,sequence_5to3,linker,readout,note
+RPT-LFA-Cas12a,LbCas12a,Lateral-flow (LFA),ssDNA,/56-FAM/TTATTATT/3Bio/,poly-T,"HybriDetect strip; test line = FAM-anti-FAM at control, cleaved reporter flows to test line",ssDNA reporter for Cas12a collateral (DETECTR). 5'FAM/FITC + 3'biotin.
+RPT-LFA-Cas13a,LwaCas13a,Lateral-flow (LFA),ssRNA,/56-FAM/rUrUrUrUrU/3Bio/,poly-U (5 nt),HybriDetect strip; poly-U cleaved by Cas13a collateral RNase,ssRNA reporter for Cas13a collateral (SHERLOCK). LwaCas13a prefers uridine.
+RPT-FQ-Cas12a,LbCas12a,Fluorescence (FQ),ssDNA,/56-FAM/TTATTATT/3IABkFQ/,poly-T,Real-time fluorescence (FAM ex485/em520); cleavage separates FAM from Iowa Black FQ,Quenched ssDNA reporter; fluorescence rises on Cas12a activation.
+RPT-FQ-Cas13a,LwaCas13a,Fluorescence (FQ),ssRNA,/56-FAM/rUrUrUrU/3IABkFQ/,poly-U (4 nt),Real-time fluorescence (FAM ex485/em520); RNase collateral cleavage,Quenched ssRNA reporter (RNaseAlert-style) for Cas13a.
+RPT-enFnCas9-Quant,enFnCas9,Fluorescence (endpoint/standard curve),FAM-labeled amplicon,(see rpa_primers.csv fwd_FAM_variant),n/a,FAM fluorescence proportional to target copies; build standard curve vs qRT-PCR,enFnCas9 quantitation uses 5'FAM RPA amplicon; binding by enFnCas9-sgRNA gives dose-dependent signal.
